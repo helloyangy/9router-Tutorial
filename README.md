@@ -83,7 +83,7 @@ sudo docker run hello-world
 设置固定密码、JWT 密钥、数据目录，并开启 API Key 强制校验。
 
 ```bash
-docker run -d \
+sudo docker run -d \
   --name 9router \
   --restart=unless-stopped \
   -p 20128:20128 \
@@ -99,7 +99,7 @@ docker run -d \
 **示例命令：**
 
 ```bash
-docker run -d \
+sudo docker run -d \
   --name 9router \
   --restart=unless-stopped \
   -p 20128:20128 \
